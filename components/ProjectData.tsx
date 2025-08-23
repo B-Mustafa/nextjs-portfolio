@@ -72,5 +72,23 @@ export const ProjectData = [
         category: "NextJs",
         deployed: true,
     },
+    {
+        name: "Mukesh Kumar & Co",
+        githubUrl: "https://github.com/B-Mustafa/business-website.git",
+        description: "Mukesh Kumar & Co is a contrusction company which serves dynamic landscape of DELHI NCR , with over 25+ years of experience ",
+        technology: "Nextjs , Tailwind Css , Shadcn , TypeScript , Resend Email ,  Clerk Auth",
+        projectUrl: "https://mukeshkumarco.com/",
+        category: "NextJs",
+        deployed: true,
+    },
+    {
+        name: "Brush And Blush Makeup",
+        githubUrl: "",
+        description: "The Trusted Name For Bridal Makeup Artist In Delhi Brush & Blush Brought to you by Shabnam",
+        technology: "Wordpress",
+        projectUrl: "https://brushandblushmakeup.com",
+        category: "Wordpress",
+        deployed: true,
+    },
     
 ];

@@ -32,9 +32,9 @@ function Timeline() {
       title: "Education",
       location: "Gujarat ",
       description:
-        "I am currently pursuing my Diploma in Computer Engineering from Gujarat Technological University.",
+        "I am completed my Diploma in Computer Engineering from Gujarat Technological University with CGPA of 9.19.",
       icon: React.createElement(LuGraduationCap),
-      date: "2022-present",
+      date: "2022 - 2025",
     },
     {
       title: "Experience",
@@ -43,6 +43,14 @@ function Timeline() {
         "I worked as an Intern at PHN Technology Pvt. Ltd. for 3 months where I worked on projects based on HTML , CSS , JavaScript .",
       icon: React.createElement(CgWorkAlt),
       date: "2023",
+    },
+    {
+      title: "Experience",
+      location: "Gujarat , Godhra",
+      description:
+        "I worked as Front-End Developer at Digital Bareeq for 1 year , where i worked with clients on real life projects and enhanced my skills through it , i worked with tech stack as next.js , mern stack and wordpress development",
+      icon: React.createElement(CgWorkAlt),
+      date: "2024 - 2025",
     },
     {
       title: "Full-Stack Developer",

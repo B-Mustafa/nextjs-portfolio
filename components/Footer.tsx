@@ -24,7 +24,7 @@ function Footer() {
           <FaYoutube />
         </Link>
       </div>
-      <p className="copyright text-base">&copy; Copyright 2024 Mustafa . All rights reserved.</p>
+      <p className="copyright text-base">&copy; Copyright 2025 Mustafa . All rights reserved.</p>
     </div>
   </footer>
   )
